@@ -1,0 +1,213 @@
+body{
+
+    background-image: url("assets/dbackground.png");
+
+    background-size: cover;
+
+    background-position: center;
+
+    background-repeat: no-repeat;
+
+    min-height: 100vh;
+
+    margin: 0;
+
+    font-family: Arial, sans-serif;
+}
+
+.container{
+
+    text-align: center;
+
+    padding: 35px;
+}
+
+/* TITLE */
+
+.title{
+
+    width: 350px;
+
+    max-width: 90%;
+
+    margin-bottom: 25px;
+}
+
+/* INPUT */
+
+.input-group{
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 15px;
+
+    align-items: center;
+}
+
+input{
+
+    width: 280px;
+
+    height: 50px;
+
+    padding: 10px;
+
+    border: 3px solid #F06AB4;
+
+    border-radius: 15px;
+
+    background-color: #F8F3F5;
+
+    color: #F07DBF;
+
+    font-size: 18px;
+
+    font-weight: 700;
+
+    outline: none;
+}
+
+input::placeholder{
+
+    color: #F07DBF;
+
+    font-weight: 700;
+}
+
+input:focus{
+
+    border-color: #F07DBF;
+
+    box-shadow: 0 0 10px rgba(240,106,180,0.4);
+}
+
+/* BUTTON */
+
+.button-img{
+
+    width: 200px;
+
+    margin-top: 20px;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.button-img:hover{
+
+    transform: scale(1.05);
+}
+
+/* RESULT */
+
+#resultArea{
+
+    display: none;
+
+    margin-top: 25px;
+}
+
+.card{
+
+    width: fit-content;
+
+    margin: 12px auto;
+
+    padding: 14px 24px;
+
+    border-radius: 25px;
+
+    font-weight: bold;
+
+    box-shadow: 4px 4px 0px rgba(0,0,0,0.15);
+}
+
+/* HARGA AKHIR */
+
+#hasil{
+
+    background: #F8B7D5;
+
+    border: 3px solid #D75D9E;
+
+    color: #A13F73;
+
+    font-size: 28px;
+
+    -webkit-text-stroke: 0.5px #000;
+}
+
+/* KAMU HEMAT */
+
+#hemat{
+
+    background: #FFD9EA;
+
+    border: 3px solid #F07DBF;
+
+    color: #C95A91;
+
+    font-size: 22px;
+
+    -webkit-text-stroke: 0.3px #000;
+}
+
+/* STATUS */
+
+#status{
+
+    background: #FFF1B8;
+
+    border: 3px solid #F5D34D;
+
+    color: #7A5B00;
+
+    font-size: 24px;
+
+    -webkit-text-stroke: 0.3px #000;
+}
+
+/* COPYRIGHT */
+
+.copyright{
+
+    margin-top: 30px;
+
+    font-size: 13px;
+
+    color: #D94D9A;
+
+    font-weight: 600;
+}
+
+/* HP */
+
+@media (max-width: 600px){
+
+    .title{
+        width: 280px;
+    }
+
+    input{
+        width: 230px;
+    }
+
+    .button-img{
+        width: 170px;
+    }
+
+    #hasil{
+        font-size: 22px;
+    }
+
+    #hemat{
+        font-size: 18px;
+    }
+
+    #status{
+        font-size: 20px;
+    }
+}
